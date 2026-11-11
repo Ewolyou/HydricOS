@@ -1,0 +1,12 @@
+v0.1: basics
+v0.2: unstable command history (up to 20 commands and in memory) and a broken "filesystem"
+v0.3: basic flat filesystem
+v0.5: more complex filesystem with directories (max 4 dirs, max 8 files per dir,
+	  no root writes, usrbin and sysbin are non-removable)
+v0.7: executables (from usrbin/ and sysbin/) AND file size increased from 512
+	  bytes to 5120 BYTES (x10 INCREASE (former: meaning finally proper execution!!!)) AND
+	  max dirs increased FROM 4 TO 8 AND max files per dir increased FROM 8 TO 16!!!
+		--- FINISH DATE: Sunday 12 July 2026
+v0.8: GUI demos  --- START DATE: Sunday 12 July 2026
+v0.9: USB enumeration demos (mouse+keyboard)
+v1.0: GUI AND USB (mouse+keyboard)

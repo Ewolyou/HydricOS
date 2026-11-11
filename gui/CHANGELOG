@@ -1,0 +1,22 @@
+v0.1: basics
+v0.2: unstable command history (up to 20 commands and in memory) and a broken "filesystem"
+v0.3: basic flat filesystem
+v0.5: more complex filesystem with directories (max 4 dirs, max 8 files per dir,
+	  no root writes, usrbin and sysbin are non-removable)
+v0.7: executables (from usrbin/ and sysbin/) AND file size increased from 512
+	  bytes to 5120 BYTES (x10 INCREASE (former: meaning finally proper execution!!!)) AND
+	  max dirs increased FROM 4 TO 8 AND max files per dir increased FROM 8 TO 16!!!
+		--- FINISH DATE: Sunday 12 July 2026
+v0.8: Framebuffer console (HydroTerm)  --- START DATE: Sunday 12 July 2026 --- FINISH DATE: Saturday 8 August 2026 (with intervals since hobby)
+v0.9: Mouse and clickables, +2 directories (10 max now), +16 files (32 max now), file size increased from 5120 bytes to 51200 bytes
+	  (MEANING FINALLY READING IMAGES AND LARGER FILES PROPERLY IS POSSIBLE!!!)--- START DATE: Monday 10 August 2026
+v1.0: GUI AND USB (mouse+keyboard)
+
+
+fixed a storage bug (i * 512 inside write_file()) for v0.8, v0.9, and the older
+console version (the bug may still exist in older copies but i will try to update them as much as i can,
+and i dont even think i have any copies of the older versions), also this is not technically a bug,
+it just skips 512 or more sectors per file, so wastes a lot of sectors,
+not a big problem for older versions where every file was a single sector,
+i dont think sectors per file really affects this but whatever i updated them
+	--- Tuesday 11 August 2026
